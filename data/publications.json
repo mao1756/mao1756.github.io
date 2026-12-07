@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:10:18.709Z",
+  "updated_at": "2026-12-07T06:09:46.111Z",
   "author": "i_bL0hwAAAAJ",
   "publications": [
     {
@@ -35,19 +35,11 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:9ZlFYXVOiuMC"
     },
     {
-      "title": "Neural Expansion: A Unified Mechanism for How Deep Neural Networks Generalize",
-      "authors": "CM Islam, SJ Chacko, M Nishino, C Zhang, X Liu",
-      "venue": "Advances in Neural Information Processing Systems 39, 2026",
-      "year": 2026,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:qxL8FJ1GzNcC"
-    },
-    {
       "title": "The Z-Gromov-Wasserstein Distance",
       "authors": "M Bauer, F Mémoli, T Needham, M Nishino",
       "venue": "Journal of Machine Learning Research 26 (291), 1-57, 2025",
       "year": 2025,
-      "citations": 25,
+      "citations": 26,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:KlAtU1dfN6UC"
     },
     {
