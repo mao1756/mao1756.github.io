@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:09:46.111Z",
+  "updated_at": "2026-12-14T06:11:33.782Z",
   "author": "i_bL0hwAAAAJ",
   "publications": [
     {
@@ -11,20 +11,20 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:Wp0gIr-vW9MC"
     },
     {
+      "title": "Metric Geometry of Lebesgue, Wasserstein, and Gromov-Wasserstein Spaces: Submetries, Curvature, and Geodesics",
+      "authors": "M Bauer, F Mémoli, T Needham, M Nishino",
+      "venue": "arXiv preprint arXiv:2608.11680, 2026",
+      "year": 2026,
+      "citations": 2,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:4TOpqqG69KYC"
+    },
+    {
       "title": "Stochastic Completeness for Landmark Shape Spaces with Induced Metrics",
       "authors": "K Habermann, M Nishino, S Sommer",
       "venue": "arXiv preprint arXiv:2609.39845, 2026",
       "year": 2026,
       "citations": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:aqlVkmm33-oC"
-    },
-    {
-      "title": "Metric Geometry of Lebesgue, Wasserstein, and Gromov-Wasserstein Spaces: Submetries, Curvature, and Geodesics",
-      "authors": "M Bauer, F Mémoli, T Needham, M Nishino",
-      "venue": "arXiv preprint arXiv:2608.11680, 2026",
-      "year": 2026,
-      "citations": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:4TOpqqG69KYC"
     },
     {
       "title": "Mechanistic Detection of Patch-Based Backdoors in CNNs via Dispersion-Guided Localization",
@@ -39,24 +39,24 @@
       "authors": "M Bauer, F Mémoli, T Needham, M Nishino",
       "venue": "Journal of Machine Learning Research 26 (291), 1-57, 2025",
       "year": 2025,
-      "citations": 26,
+      "citations": 27,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:KlAtU1dfN6UC"
-    },
-    {
-      "title": "Adversarial Attack on Large Language Models using Exponentiated Gradient Descent",
-      "authors": "S Biswas, M Nishino, SJ Chacko, X Liu",
-      "venue": "2025 International Joint Conference on Neural Networks (IJCNN), 1–9, 2025",
-      "year": 2025,
-      "citations": 10,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:eQOLeE2rZwMC"
     },
     {
       "title": "NeuroShield-ViT: Mechanistic Understandings of Representation Vulnerabilities and Engineering Robust Vision Transformers",
       "authors": "CM Islam, SJ Chacko, M Nishino, X Liu",
       "venue": "International Symposium on Visual Computing, 27-40, 2025",
       "year": 2025,
-      "citations": 8,
+      "citations": 9,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:5nxA0vEk-isC"
+    },
+    {
+      "title": "Adversarial Attack on Large Language Models using Exponentiated Gradient Descent",
+      "authors": "S Biswas, M Nishino, SJ Chacko, X Liu",
+      "venue": "2025 International Joint Conference on Neural Networks (IJCNN), 1–9, 2025",
+      "year": 2025,
+      "citations": 9,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:eQOLeE2rZwMC"
     },
     {
       "title": "Unaligning everything: Or aligning any text to any image in multimodal models",
