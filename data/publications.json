@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:11:33.782Z",
+  "updated_at": "2026-12-21T06:08:57.036Z",
   "author": "i_bL0hwAAAAJ",
   "publications": [
     {
@@ -17,6 +17,14 @@
       "year": 2026,
       "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:4TOpqqG69KYC"
+    },
+    {
+      "title": "Neural Expansion: A Unified Mechanism for How Deep Neural Networks Generalize",
+      "authors": "CM Islam, SJ Chacko, M Nishino, C Zhang, X Liu",
+      "venue": "arXiv preprint arXiv:2610.23716, 2026",
+      "year": 2026,
+      "citations": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:ZeXyd9-uunAC"
     },
     {
       "title": "Stochastic Completeness for Landmark Shape Spaces with Induced Metrics",
