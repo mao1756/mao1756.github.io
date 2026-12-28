@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:08:57.036Z",
+  "updated_at": "2026-12-28T06:09:05.078Z",
   "author": "i_bL0hwAAAAJ",
   "publications": [
     {
@@ -15,7 +15,7 @@
       "authors": "M Bauer, F Mémoli, T Needham, M Nishino",
       "venue": "arXiv preprint arXiv:2608.11680, 2026",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:4TOpqqG69KYC"
     },
     {
@@ -47,8 +47,16 @@
       "authors": "M Bauer, F Mémoli, T Needham, M Nishino",
       "venue": "Journal of Machine Learning Research 26 (291), 1-57, 2025",
       "year": 2025,
-      "citations": 27,
+      "citations": 28,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:KlAtU1dfN6UC"
+    },
+    {
+      "title": "Adversarial Attack on Large Language Models using Exponentiated Gradient Descent",
+      "authors": "S Biswas, M Nishino, SJ Chacko, X Liu",
+      "venue": "2025 International Joint Conference on Neural Networks (IJCNN), 1–9, 2025",
+      "year": 2025,
+      "citations": 10,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:eQOLeE2rZwMC"
     },
     {
       "title": "NeuroShield-ViT: Mechanistic Understandings of Representation Vulnerabilities and Engineering Robust Vision Transformers",
@@ -57,14 +65,6 @@
       "year": 2025,
       "citations": 9,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:5nxA0vEk-isC"
-    },
-    {
-      "title": "Adversarial Attack on Large Language Models using Exponentiated Gradient Descent",
-      "authors": "S Biswas, M Nishino, SJ Chacko, X Liu",
-      "venue": "2025 International Joint Conference on Neural Networks (IJCNN), 1–9, 2025",
-      "year": 2025,
-      "citations": 9,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=i_bL0hwAAAAJ&pagesize=100&citation_for_view=i_bL0hwAAAAJ:eQOLeE2rZwMC"
     },
     {
       "title": "Unaligning everything: Or aligning any text to any image in multimodal models",
